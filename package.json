@@ -3,7 +3,7 @@
   "private": true,
   "version": "2.1.0",
   "type": "module",
-  "homepage": "https://douglasrodriguees.github.io/criagram-ai",
+  "homepage": "https://vltreAI.github.io/criagram-ai",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
